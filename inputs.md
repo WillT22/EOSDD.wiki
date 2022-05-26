@@ -1,1 +1,1 @@
-The inputs folder holds inputs created by the function found at Matlab/flux_surface/input_flux_coordinates.m. This is done using a function due to the large amount of data required for an input file.
+The inputs folder holds inputs created by the function found at [Matlab/flux_surface/input_flux_coordinate](https://github.com/WillT22/EOSDD/blob/9a62396a927959f3e342e94184a00e2773d8d15a/Matlab/flux_surface/input_flux_coordinates.m). This is done using a function due to the large amount of data required for an input file.
