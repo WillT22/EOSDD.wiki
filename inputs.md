@@ -1,0 +1,1 @@
+The inputs folder holds inputs created by the EOSDD/Matlab/flux_surface/input_flux_coordinates.m function. This is done using a function due to the large amount of data required for an input file.
