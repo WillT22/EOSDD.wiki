@@ -1,0 +1,1 @@
+The w7x folder is the location of working examples run on STELLOPT specifically for the W7X stellarator data.
