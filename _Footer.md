@@ -1,4 +1,5 @@
-Created by William Teague[^1] under the advisement of Dr. Kenneth Hammond [^2] and Dr. Matthew Goeckner [^1]
+Created by William Teague <a href="#note1" id="note1ref"><sup>1</sup></a> under the advisement of Dr. Kenneth Hammond <a href="#note2" id="note2ref"><sup>2</sup></a> and Dr. Matthew Goeckner <a href="#note1" id="note1ref"><sup>1</sup></a>
 
-[^1]: The University of Texas at Dallas
-[^2]: Princeton Plasma Physics Laboratory
+<a id="note1" href="#note1ref"><sup>1</sup></a> The University of Texas at Dallas
+
+<a id="note2" href="#note2ref"><sup>2</sup></a> Princeton Plasma Physics Laboratory
