@@ -44,6 +44,19 @@ Within the simple and complex functions for creating faceted toroidal surfaces, 
 The area algorithm by itself is found in the [tri_area](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/tri_area.m) function and can be tested using the [area_test.m](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/area_test.m) code.
 
 ## Graphing Faceted Surfaces
+The [toroidal_graph](https://github.com/WillT22/EOSDD/blob/2601eaccd7dbef2696dfbf631bbd6c80bfbf1de0/Matlab/toroidal_mesh/toroidal_graph.m) section has a few options for plotting created plasma-conforming surface data. 
+
+0. function plots only surface vertices
+1. function plots entire surface using a patch method (this is the default option)
+2. function plots surface between two given angles (angles can only be changed in this function at this time)
+3. function plots lower half only of surface
+
+With these options, we can view hit points on a provided surface, view the surface from any angle or location, and view segments of the surface to get an idea of plasma symmetry. Examples of this are shown below.
+
+<img src="https://user-images.githubusercontent.com/86630672/170800639-55c41adc-eeaa-4071-9640-fa93b32676d9.png" alt="drawing" height="250"/>  
+<br/><br/>
+<img src="https://user-images.githubusercontent.com/86630672/170800645-d9cebb46-68e3-4bd4-baae-47dbe941ddb7.png" alt="drawing" height="250"/>
+<img src="https://user-images.githubusercontent.com/86630672/170800632-44919e49-1510-479d-98d1-73eee1fd695f.png" alt="drawing" height="250"/>
 
 ## Data Type Conversion
 Data outputted by the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_mesh.m) function is only readable by Matlab in the structure format in which it exists. To save the surface data as a .dat file for use in FIELDLINES runs, we created the [toroidal_data](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_data.m) function. To import surface data from a created file back into Matlab, we created the [toroidal_vd_read](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_vd_read.m) code.
