@@ -14,7 +14,7 @@ The primary functions I used in this section are the [toroidal_mesh](https://git
 ## Creating Faceted Tori
 In creating a simple torus, the file [EOSDD/Matlab/toroidal_mesh/torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
 
-<img src="https://user-images.githubusercontent.com/86630672/170792674-bd9a71bb-4bc5-4220-86ee-0089946fb190.png" alt="drawing" height="300"/>  <img src="https://user-images.githubusercontent.com/86630672/170792670-6162fc59-bd17-4494-acb9-8d2f0d10ca29.png" alt="drawing" height="300"/>
+<img src="https://user-images.githubusercontent.com/86630672/170792674-bd9a71bb-4bc5-4220-86ee-0089946fb190.png" alt="drawing" height="250"/>  <img src="https://user-images.githubusercontent.com/86630672/170792670-6162fc59-bd17-4494-acb9-8d2f0d10ca29.png" alt="drawing" height="250"/>
 
 The function takes four possible inputs but can also run with default options. These inputs are:
 * R: the major radius of the torus
@@ -30,8 +30,8 @@ This simple program can be modified to create a toroidal figure with every facet
 
 where m and n are the poloidal and toroidal mode numbers respectively, M and N are the total numbers of poloidal and toroidal modes in the series respectively, r<sub>mn</sub> is the radial component of a mode, z<sub>mn</sub> is the z component of a mode, s is the sign convention (taken to be s = 1 here), and p is the number of periods (taken to be p = 3 for the NCSX example). The cylindrical vertex coordinates can then be converted to Cartesian coordinates with ease, thus outputting the required data for the complex tori.
 
-<img src="https://user-images.githubusercontent.com/86630672/170792661-d1fb62b4-029b-4a89-950b-94f94787ee82.png" alt="drawing" height="300"/>
-<img src="https://user-images.githubusercontent.com/86630672/170792651-dae5e2b2-21d2-44cd-9990-7bab8b2f03d7.png" alt="drawing" height="300"/>
+<img src="https://user-images.githubusercontent.com/86630672/170792661-d1fb62b4-029b-4a89-950b-94f94787ee82.png" alt="drawing" height="250"/>
+<img src="https://user-images.githubusercontent.com/86630672/170792651-dae5e2b2-21d2-44cd-9990-7bab8b2f03d7.png" alt="drawing" height="250"/>
 
 ## Toroidal Facet Area
 Within the simple and complex functions for creating faceted toroidal surfaces, there is a component that finds the area of each triangular facet in the mesh. This component uses the simple equation for the area of a triangle
