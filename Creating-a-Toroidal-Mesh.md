@@ -34,11 +34,11 @@ where m and n are the poloidal and toroidal mode numbers respectively, M and N a
 <img src="https://user-images.githubusercontent.com/86630672/170792651-dae5e2b2-21d2-44cd-9990-7bab8b2f03d7.png" alt="drawing" height="250"/>
 
 ## Toroidal Facet Area
-Within the simple and complex functions for creating faceted toroidal surfaces, there is a component that finds the area of each triangular facet in the mesh. This component uses the simple equation for the area of a triangle
+Within the simple and complex functions for creating faceted toroidal surfaces, there is a component that finds the area of each triangular facet in the mesh. The area of the triangular facet is subject to change based on its location on the surface. The area finding algorithm uses the simple equation for the area of a triangle for any triangle, with an example triangle given below.
 
-<img src="https://user-images.githubusercontent.com/86630672/170796562-66ac7ae9-421a-4bbd-9b95-2b41fa69a78a.png" alt="drawing" height="75"/>
-
-to 
+<img src="https://user-images.githubusercontent.com/86630672/170796562-66ac7ae9-421a-4bbd-9b95-2b41fa69a78a.png" alt="drawing" height="75"/>  
+<br/><br/>
+<img src="https://user-images.githubusercontent.com/86630672/170797643-79fc8d8c-712f-4437-b11f-59aa004b9a27.png" alt="drawing" height="250"/>
 
 ## Graphing Faceted Surfaces
 
