@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 This page refers to the codes found in [EOSDD/Matlab/toroidal_mesh/](https://github.com/WillT22/EOSDD/tree/main/Matlab/toroidal_mesh). The toroidal mesh section of code covers the following:
 1. [Graphing of simple faceted tori using an algorithm connecting vertices](#simple-faceted-tori)
@@ -7,12 +7,12 @@ This page refers to the codes found in [EOSDD/Matlab/toroidal_mesh/](https://git
 4. [Determination of area for each facet of a given torus](#toroidal-facet-area)
 5. [Interchanging mesh data from Matlab data types to .dat files and back](#data-type-conversion)
 
-# Simple Faceted Tori
+## Simple Faceted Tori
 
-# Importing Nescin Files 
+## Importing Nescin Files 
 
-# Complex Toroidal Mesh
+## Complex Toroidal Mesh
 
-# Toroidal Facet Area
+## Toroidal Facet Area
 
-# Data Type Conversion
+## Data Type Conversion
