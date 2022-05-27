@@ -44,7 +44,7 @@ Within the simple and complex functions for creating faceted toroidal surfaces, 
 The area algorithm by itself is found in the [tri_area](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/tri_area.m) function and can be tested using the [area_test.m](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/area_test.m) code.
 
 ## Graphing Faceted Surfaces
-The [toroidal_graph](https://github.com/WillT22/EOSDD/blob/2601eaccd7dbef2696dfbf631bbd6c80bfbf1de0/Matlab/toroidal_mesh/toroidal_graph.m) section has a few options for plotting created plasma-conforming surface data. 
+The [toroidal_graph](https://github.com/WillT22/EOSDD/blob/2601eaccd7dbef2696dfbf631bbd6c80bfbf1de0/Matlab/toroidal_mesh/toroidal_graph.m) function has a few options for plotting created plasma-conforming surface data. 
 
 0. function plots only surface vertices
 1. function plots entire surface using a patch method (this is the default option)
