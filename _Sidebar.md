@@ -8,7 +8,7 @@
     * [Importing Nescin Files](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#importing-nescin-files)
     * [Creating Faceted Surfaces](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#creating-faceted-surfaces)
     * [Toroidal Facet Area](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#toroidal-facet-area)
-    * [Graphing Faceted Tori](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#graphing-faceted-tori)
+    * [Graphing Faceted Surfaces](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#graphing-faceted-surfaces)
     * [Data Type Conversion](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#data-type-conversion)
 * [Creating Coordinate Inputs](https://github.com/WillT22/EOSDD/wiki/Creating-Coordinate-Inputs)
 * [Utilizing the Least-Sqaures Method](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method)
