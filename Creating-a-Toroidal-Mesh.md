@@ -4,14 +4,14 @@ This page refers to the codes found in [EOSDD/Matlab/toroidal_mesh/](https://git
 1. [Importation and use of data from nescin files found using the BNORM function of STELLOPT](#importing-nescin-files)
 2. [Implementation of functions to find form-fitting tori for the last closed flux surface as found in nescin file](#creating-faceted-tori)
 4. [Determination of area for each facet of a given torus](#toroidal-facet-area)
-3. [Graphing previously found data for faceted tori](#graphing-faceted-tori)
+3. [Graphing previously found data for faceted tori](#graphing-faceted-surfaces)
 5. [Interchanging mesh data from Matlab data types to .dat files and back](#data-type-conversion)
 
 The primary functions I used in this section are the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function which creates complex toroidal meshes and the [toroidal_graph](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_graph.m) function which allows visualization of vertex-face data.
 
 ## Importing Nescin Files 
 
-## Creating Faceted Tori
+## Creating Faceted Surfaces
 In creating a simple torus, the file [EOSDD/Matlab/toroidal_mesh/torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
 
 <img src="https://user-images.githubusercontent.com/86630672/170792674-bd9a71bb-4bc5-4220-86ee-0089946fb190.png" alt="drawing" height="250"/>  <img src="https://user-images.githubusercontent.com/86630672/170792670-6162fc59-bd17-4494-acb9-8d2f0d10ca29.png" alt="drawing" height="250"/>
@@ -40,7 +40,7 @@ Within the simple and complex functions for creating faceted toroidal surfaces, 
 
 to 
 
-## Graphing Faceted Tori
+## Graphing Faceted Surfaces
 
 ## Data Type Conversion
 
