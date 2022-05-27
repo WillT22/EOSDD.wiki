@@ -10,10 +10,10 @@ This page refers to the codes found in [EOSDD/Matlab/toroidal_mesh/](https://git
 The primary functions I used in this section are the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function which creates complex toroidal meshes and the [toroidal_graph](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_graph.m) function which allows visualization of vertex-face data.
 
 ## Importing Nescin Files 
-
+Data from nescin files is the foundation of creating a plasma-conforming surface a specified distance away from the edge of the last closed flux surface as found in FIELDLINES. To read nescin files, we created a [read_nescin](https://github.com/WillT22/EOSDD/blob/main/Matlab/read_nescin.m) function to extract necessary data into an array for use in Fourier series when creating plasma-conforming surfaces. This file-reading code is implemented in the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function.
 
 ## Creating Faceted Surfaces
-In creating a simple torus, the file [EOSDD/Matlab/toroidal_mesh/torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
+In creating a simple torus, the file [torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
 
 <img src="https://user-images.githubusercontent.com/86630672/170792674-bd9a71bb-4bc5-4220-86ee-0089946fb190.png" alt="drawing" height="250"/>  <img src="https://user-images.githubusercontent.com/86630672/170792670-6162fc59-bd17-4494-acb9-8d2f0d10ca29.png" alt="drawing" height="250"/>
 
