@@ -5,11 +5,10 @@
 ***Code Documentation***
 
 * [Creating a Toroidal Mesh](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh)
-    * [Simple Faceted Tori](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#simple-faceted-tori)
     * [Importing Nescin Files](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#importing-nescin-files)
-    * [Complex Toroidal Mesh](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#complex-toroidal-mesh)
-    * [Graphing Faceted Tori](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#graphing-faceted-tori)
+    * [Creating Faceted Surfaces](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#creating-faceted-surfaces)
     * [Toroidal Facet Area](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#toroidal-facet-area)
+    * [Graphing Faceted Tori](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#graphing-faceted-tori)
     * [Data Type Conversion](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#data-type-conversion)
 * [Creating Coordinate Inputs](https://github.com/WillT22/EOSDD/wiki/Creating-Coordinate-Inputs)
 * [Utilizing the Least-Sqaures Method](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method)
