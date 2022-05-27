@@ -7,13 +7,13 @@ This page refers to the codes found in [EOSDD/Matlab/toroidal_mesh/](https://git
 3. [Graphing previously found data for faceted tori](#graphing-faceted-surfaces)
 5. [Interchanging mesh data from Matlab data types to .dat files and back](#data-type-conversion)
 
-The primary functions I used in this section are the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function which creates complex toroidal meshes and the [toroidal_graph](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_graph.m) function which allows visualization of vertex-face data.
+The primary functions I used in this section are the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_mesh.m) function which creates complex toroidal meshes and the [toroidal_graph](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_graph.m) function which allows visualization of vertex-face data.
 
 ## Importing Nescin Files 
-Data from nescin files is the foundation of creating a plasma-conforming surface a specified distance away from the edge of the last closed flux surface as found in FIELDLINES. To read nescin files, we created a [read_nescin](https://github.com/WillT22/EOSDD/blob/main/Matlab/read_nescin.m) function to extract necessary data into an array for use in Fourier series when creating plasma-conforming surfaces. This file-reading code is implemented in the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function.
+Data from nescin files is the foundation of creating a plasma-conforming surface a specified distance away from the edge of the last closed flux surface as found in FIELDLINES. To read nescin files, we created a [read_nescin](https://github.com/WillT22/EOSDD/blob/main/Matlab/read_nescin.m) function to extract necessary data into an array for use in Fourier series when creating plasma-conforming surfaces. This file-reading code is implemented in the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_mesh.m) function.
 
 ## Creating Faceted Surfaces
-In creating a simple torus, the file [torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
+In creating a simple torus, the function [torus_vd](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
 
 <img src="https://user-images.githubusercontent.com/86630672/170792674-bd9a71bb-4bc5-4220-86ee-0089946fb190.png" alt="drawing" height="250"/>  <img src="https://user-images.githubusercontent.com/86630672/170792670-6162fc59-bd17-4494-acb9-8d2f0d10ca29.png" alt="drawing" height="250"/>
 
@@ -25,7 +25,7 @@ The function takes four possible inputs but can also run with default options. T
 
 The toroidal and poloidal angles are found from the number of segments taken in the toroidal and poloidal direction, respectively. The angles are then used with the radial components to convert the data from toroidal to Cartesian coordinates. To connect the vertices into faces, we numbered the vertices and created an algorithm that connects local vertices into a system of triangular facets. While this algorithm has a simple component applying to most of the torus, it grows in complexity when connecting the first and last vertices in each column and row. 
 
-This simple program can be modified to create a toroidal figure with every facet having a similar distance from the last closed flux surface of the bulk plasma simulated. The distance between the figure and the flux surface is dependent on the nescin file and thus the computation run through the BNORM function. This modification was done in full to create the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/toroidal_mesh.m) function which holds an identical triangular face creation algorithm to the simple case. Because the complex function uses nescin data, finding vertex coordinates in cylindrical coordinates uses Fourier functions:
+This simple program can be modified to create a toroidal figure with every facet having a similar distance from the last closed flux surface of the bulk plasma simulated. The distance between the figure and the flux surface is dependent on the nescin file and thus the computation run through the BNORM function. This modification was done in full to create the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_mesh.m) function which holds an identical triangular face creation algorithm to the simple case. Because the complex function uses nescin data, finding vertex coordinates in cylindrical coordinates uses Fourier functions:
 
 <img src="https://user-images.githubusercontent.com/86630672/170794972-ea970acb-ab1e-4aee-b6c7-375f664f9d1d.png" alt="drawing" height="150"/>
 
@@ -41,9 +41,9 @@ Within the simple and complex functions for creating faceted toroidal surfaces, 
 <br/><br/>
 <img src="https://user-images.githubusercontent.com/86630672/170797643-79fc8d8c-712f-4437-b11f-59aa004b9a27.png" alt="drawing" height="250"/>
 
-The area algorithm by itself is found in the [tri_area](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/tri_area.m) function and can be tested using the [area_test.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/area_test.m) code.
+The area algorithm by itself is found in the [tri_area](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/tri_area.m) function and can be tested using the [area_test.m](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/area_test.m) code.
 
 ## Graphing Faceted Surfaces
 
 ## Data Type Conversion
-
+Data outputted by the [toroidal_mesh](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_mesh.m) function is only readable by Matlab in the structure format in which it exists. To save the surface data as a .dat file for use in FIELDLINES runs, we created the [toroidal_data](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_data.m) function. To import surface data from a created file back into Matlab, we created the [toroidal_vd_read](https://github.com/WillT22/EOSDD/blob/32bbb8bbe875cb1d17544dc736bdfe437cc913ea/Matlab/toroidal_mesh/toroidal_vd_read.m) code.
