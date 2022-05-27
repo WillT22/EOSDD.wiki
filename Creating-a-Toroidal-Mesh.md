@@ -11,6 +11,7 @@ The primary functions I used in this section are the [toroidal_mesh](https://git
 
 ## Importing Nescin Files 
 
+
 ## Creating Faceted Surfaces
 In creating a simple torus, the file [EOSDD/Matlab/toroidal_mesh/torus_vd.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/torus_vd.m) contains the method for finding the vertex and face data with the end result shown below.
 
@@ -39,6 +40,8 @@ Within the simple and complex functions for creating faceted toroidal surfaces, 
 <img src="https://user-images.githubusercontent.com/86630672/170796562-66ac7ae9-421a-4bbd-9b95-2b41fa69a78a.png" alt="drawing" height="75"/>  
 <br/><br/>
 <img src="https://user-images.githubusercontent.com/86630672/170797643-79fc8d8c-712f-4437-b11f-59aa004b9a27.png" alt="drawing" height="250"/>
+
+The area algorithm by itself is found in the [tri_area](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/tri_area.m) function and can be tested using the [area_test.m](https://github.com/WillT22/EOSDD/blob/main/Matlab/toroidal_mesh/area_test.m) code.
 
 ## Graphing Faceted Surfaces
 
