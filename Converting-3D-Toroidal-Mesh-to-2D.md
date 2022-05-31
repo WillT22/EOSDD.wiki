@@ -1,8 +1,7 @@
-## Overview
 In order to better visualize heat flux data, we needed to visualize it in a different way. 
 
-<img src="https://user-images.githubusercontent.com/86630672/171077881-a008b150-7c19-4d95-886e-962252a57227.png" height="300"/>
-<img src="https://user-images.githubusercontent.com/86630672/171077897-b064c080-4472-4cf5-84bf-03c6e7bab6fc.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/86630672/171077881-a008b150-7c19-4d95-886e-962252a57227.png" height="280"/>
+<img src="https://user-images.githubusercontent.com/86630672/171077897-b064c080-4472-4cf5-84bf-03c6e7bab6fc.png" height="280"/>
 
 With a 3D toroidal figure (left), we had to look from many different angles to get a good idea of what was happening over the entire figure. By unwrapping the tori, we were able to get a graph of uniform triangular facets that depended only on the &Phi; and &theta; coordinates (right).
 
