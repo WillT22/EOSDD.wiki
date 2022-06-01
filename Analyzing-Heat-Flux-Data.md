@@ -20,8 +20,11 @@ must be satisfied. To be assigned the upper righthand triangle, the inequality c
 
 <img src="https://user-images.githubusercontent.com/86630672/171291669-34e72fc4-7429-46ed-8cd4-09587ac66d85.png" height="40"/>
 
-For these inequalites, if the hit point belongs to the lower left triangle, we represent that as a 0 in the array H<sub>assign</sub>. For the upper right triangle, we represent that as a 1 in the array. The index of the triangle _i_ is then found by the equation
+For these inequalites, if the hit point belongs to the lower left triangle, we represent that as a 0 in the array H<sub>assign</sub>. For the upper right triangle, we represent that as a 1 in the array. The index of the triangle _i_ to which the hit point belongs is then found by the equation
 
 <img src="https://user-images.githubusercontent.com/86630672/171297201-2438fe1d-519c-4e16-a700-9291e1968481.png" height="40"/>
 
 ## Heat Flux Density Calculations
+To calculate heat flux, we must interpret hit point data in a useful format. Within the same [variability](https://github.com/WillT22/EOSDD/blob/5fab958445dff3e3fd23f6c04284779e7f2a76ec/Matlab/2d_analysis/variability.m) function, we first count the number of hit points in each triangle. We then divide this number by the total number of hit points to find the ratio of hit points per triangle.   Next, we divide the ratio of hit points by the area of each triangle (in square meters) as found in the boundary surface data file to find heat flux density.
+
+For samples, we replicate the same calculations using a random selection of hit points. For each sample we take, we also find the error of each sample, the average error of all samples, the average error for all triangles in a sample, the standard deviation of the error for all triangles, and the variance of every sample. The heat flux density and variance can be plotted using the [plot_2d](https://github.com/WillT22/EOSDD/blob/7130d38a5aa607517fde6fdd394c530e254f42b2/Matlab/2d_analysis/plot_2d.m) function.
