@@ -18,4 +18,7 @@
     * [Approximating &theta; with Archtangent](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method#approximating-%CE%B8-with-arctangent)
     * [Approximating &theta; with the Least Squares Method](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method#approximating-%CE%B8-with-the-least-squares-method)
 * [Converting 3D Toroidal Mesh to 2D](https://github.com/WillT22/EOSDD/wiki/Converting-3D-Toroidal-Mesh-to-2D)
-* [Analyzing Heat Flux Data in 2D](https://github.com/WillT22/EOSDD/wiki/Analyzing-Heat-Flux-Data-in-2D)
+* [Analyzing Heat Flux Data](https://github.com/WillT22/EOSDD/wiki/Analyzing-Heat-Flux-Data)
+    * [Importing Data](https://github.com/WillT22/EOSDD/wiki/Analyzing-Heat-Flux-Data#importing-data)
+    * [Assigning Hit Points to a Triangle](https://github.com/WillT22/EOSDD/wiki/Analyzing-Heat-Flux-Data#assigning-hit-points-to-a-triangle)
+    * [Heat Flux Density Calculations](https://github.com/WillT22/EOSDD/wiki/Analyzing-Heat-Flux-Data#heat-flux-density-calculations)
