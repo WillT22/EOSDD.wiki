@@ -11,7 +11,7 @@
     * [Graphing Faceted Surfaces](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#graphing-faceted-surfaces)
     * [Data Type Conversion](https://github.com/WillT22/EOSDD/wiki/Creating-a-Toroidal-Mesh#data-type-conversion)
 * [Creating Coordinate Inputs](https://github.com/WillT22/EOSDD/wiki/Creating-Coordinate-Inputs)
-* [Utilizing the Least Sqaures Method](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method)
+* [Utilizing the Least Squares Method](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method)
     * [Importing Data](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method#importing-data)
     * [Least Squares Residuals](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method#least-squares-residuals)
     * [Least Squares Jacobian](https://github.com/WillT22/EOSDD/wiki/Utilizing-the-Least-Squares-Method#least-squares-jacobian)
